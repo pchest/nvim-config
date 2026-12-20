@@ -192,6 +192,9 @@ let g:matchup_delim_noskips = 0
 " Show offscreen match pair in popup window
 let g:matchup_matchparen_offscreen = {'method': 'popup'}
 
+" Hide the error/warning log window on startup
+let g:vimtex_quickfix_mode = 0
+
 """""""""""""""""""""""""" asyncrun.vim settings """"""""""""""""""""""""""
 " Automatically open quickfix window of 6 line tall after asyncrun starts
 let g:asyncrun_open = 6
