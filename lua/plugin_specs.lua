@@ -189,7 +189,18 @@ local plugin_specs = {
         window_overlap_clear_ft_ignore = { "cmp_menu", "cmp_docs", "" },
     },
   },
-
+  {
+    "jalvesaq/zotcite",
+      dependencies = {
+          "nvim-treesitter/nvim-treesitter",
+          "nvim-telescope/telescope.nvim",
+        },
+        config = function ()
+            require("zotcite").setup({
+                -- your options here (see doc/zotcite.txt)
+            })
+        end
+  },
   {
     'hat0uma/csvview.nvim',
     config = function()
